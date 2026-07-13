@@ -1,0 +1,4 @@
+# Node.js >= 16.0.0 required
+# Install dependencies with: npm install
+
+ws@^8.18.0

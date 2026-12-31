@@ -1,5 +1,7 @@
 # VAULTCHAT
 
+Explore a room-based group chat interface that uses WebSockets for live messages without a user account.
+
 Ephemeral, room-based group chat over WebSockets. No accounts. No message history. No persistence. When the server stops, everything is gone.
 
 ---
